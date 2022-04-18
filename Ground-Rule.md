@@ -9,7 +9,7 @@
 - dev: 공통 브랜치
 - dev-FE: FE 디폴트 브랜치
 - dev-BE: BE 디폴트 브랜치
-- 기능별 브랜치: feature_기능명
+- 기능별 브랜치: feature-기능명
 
 
 ### 커밋 컨벤션
