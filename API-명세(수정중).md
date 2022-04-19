@@ -10,6 +10,6 @@ ref.
 
 * Query String / Path Variable
 https://ryan-han.com/post/translated/pathvariable_queryparam/ </br>
-https://yusang.tistory.com/70
-https://ssungkang.tistory.com/entry/Web-Path-Variable-VS-Query-Parameter
+https://yusang.tistory.com/70 </br>
+https://ssungkang.tistory.com/entry/Web-Path-Variable-VS-Query-Parameter </br>
 
