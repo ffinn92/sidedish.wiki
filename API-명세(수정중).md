@@ -9,4 +9,5 @@
 ref.
 
 https://ryan-han.com/post/translated/pathvariable_queryparam/
+https://yusang.tistory.com/70
 
