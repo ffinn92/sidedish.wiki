@@ -6,4 +6,7 @@
 |상세페이지 조회|GET|/api/menus/{id}|
 |주문하기|PATCH|/api/menus/order/{id}|
 
+ref.
+
+https://ryan-han.com/post/translated/pathvariable_queryparam/
 
