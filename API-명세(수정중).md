@@ -8,8 +8,12 @@
 
 ref.
 
-* Query String / Path Variable
-https://ryan-han.com/post/translated/pathvariable_queryparam/ </br>
-https://yusang.tistory.com/70 </br>
-https://ssungkang.tistory.com/entry/Web-Path-Variable-VS-Query-Parameter </br>
+- Query String / Path Variable </br>
+
+<br> https://ryan-han.com/post/translated/pathvariable_queryparam/ </br>
+<br> https://yusang.tistory.com/70 </br>
+<br> https://ssungkang.tistory.com/entry/Web-Path-Variable-VS-Query-Parameter </br>
+<br> https://brownbears.tistory.com/448 </br>
+
+
 
