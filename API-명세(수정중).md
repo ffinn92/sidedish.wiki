@@ -1,11 +1,6 @@
 # Sidedish API
 
-|기능명|Method|URL|
-|:---:|---|---|
-|모든 메뉴 조회|GET|/api/menus|
-|상세페이지 조회|GET|/api/menus/{id}|
-|주문하기|PATCH|/api/menus/order/{id}|
-
+- [API 명세 Documents](https://documenter.getpostman.com/view/20581213/Uyr8jwoG)
 ref.
 
 - Query String / Path Variable </br>
