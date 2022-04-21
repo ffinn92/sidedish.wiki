@@ -1,5 +1,5 @@
 
-![sidedish_dbtable_01 (1)](https://user-images.githubusercontent.com/87681380/164353393-9114ecc7-cf23-4566-a4e5-bc09d2b8044d.jpg)
+![sidedish_dbtable_01](https://user-images.githubusercontent.com/87681380/164354302-57e5460a-f21c-4076-a125-2f0381ef7f99.jpg)
 
 
 ref.
